@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+  <title>aribin Home</title>
+
+  <link rel="stylesheet" href="output.css">
+
+</head>
+<body>
+ 
+ <main class="max-w-4xl mx-auto px-6 py-10">
+  
+  <h1 class="text-5xl font-bold text-red-700 text-center mb-8">
+    Welcome to Airbnb
+  </h1>
+
+  <ul class="space-y-4">
+    <% registeredHome.forEach(home => { %>
+      <li class="bg-white shadow-md rounded-lg p-4 border border-gray-200 hover:shadow-lg transition duration-300">
+        <span class="text-lg font-medium text-gray-800">
+          <%= home.houseName %>
+        </span>
+      </li>
+    <% }) %>
+  </ul>
+  <br>
+  <br>
+
+</main>
+  <a href="/host/add-home">Add Home</a>
+</body>
+</html>
